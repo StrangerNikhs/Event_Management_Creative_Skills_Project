@@ -1,0 +1,107 @@
+/* Container background */
+.event-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* background: #e6f7ff; */
+  background: linear-gradient(180deg, #3a0d0d, #8b0000);
+}
+
+/* Card */
+.event-card {
+  background: linear-gradient(180deg, #3a0d0d, #8b0000);
+  padding: 40px 30px;
+  width: 500px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  box-shadow: 0 20px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 0.8s ease;
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #f2c94c;
+}
+
+/* Input group with icon */
+.input-group {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #f2c94c;
+  margin-bottom: 20px;
+  padding: 8px 0;
+}
+
+.input-group .icon {
+  color: #f2c94c;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  color: #fff;
+  background: transparent;
+  font-size: 15px;
+  padding: 6px 0;
+}
+/* .input-group .date-co {
+  color: #fff;
+} */
+
+/* Button */
+.btn-submit {
+  width: 100%;
+  background: #f2c94c;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+  background: #f2994a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(242, 153, 74, 0.4);
+}
+
+/* Footer text */
+.footer-text {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: gray;
+}
+
+.footer-text a {
+  color: #f2994a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

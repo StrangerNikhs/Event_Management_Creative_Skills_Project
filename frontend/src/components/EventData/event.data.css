@@ -1,0 +1,99 @@
+/* Container */
+.events-container {
+  /* background: linear-gradient(180deg, #3a0d0d, #8b0000); */
+  padding: 20px;
+  border-radius: 8px;
+  display: table;
+  border: 2px solid #fff;
+  /* overflow: hidden; */
+}
+
+.event-data-background {
+  background: linear-gradient(180deg, #3a0d0d, #8b0000);
+  border-radius: 8px;
+  display: table;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Title */
+.event-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Table */
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+  font-size: 15px;
+  background: transparent;
+  /* overflow: hidden; */
+}
+
+/* Header */
+.custom-thead {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.custom-thead th {
+  padding: 14px;
+  color: #ffc107;
+  text-align: center;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Table rows */
+.custom-table tbody tr td {
+  padding: 12px 20px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  min-width: 200px;
+}
+
+/* Hover effect */
+.custom-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transition: 0.3s ease-in-out;
+}
+
+/* Green & Red text */
+.text-success {
+  color: #4caf50 !important;
+  font-weight: bold;
+}
+
+.text-danger {
+  color: #ff5252 !important;
+  font-weight: bold;
+}
+
+/* normal row */
+.fade-in-row {
+  transition: background-color 0.3s ease;
+  color: #fff;
+}
+
+/* when seats are full */
+.row-full {
+  background-color: #ffffff;
+  color: #721c24;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
